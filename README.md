@@ -58,7 +58,7 @@ BillFlow is a bill and customer management application built for tracking invoic
 Before running the project, make sure you have:
 
 - Node.js 18+ or later
-- pnpm (recommended) or npm
+- npm
 - PostgreSQL installed and running locally
 - A database created for the app
 
